@@ -1,0 +1,1 @@
+This is installation details page.
